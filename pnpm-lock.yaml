@@ -1,0 +1,22 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .:
+    dependencies:
+      micro-method-router:
+        specifier: ^0.1.0
+        version: 0.1.0
+
+packages:
+
+  micro-method-router@0.1.0:
+    resolution: {integrity: sha512-okI4LwG9GjSMuLLi+O8ww1sgTklEidLBIBZePfMjtHVUa8adeoImEijc/ddjm3hFvUGzXa+GETzpWquIE01aDQ==}
+
+snapshots:
+
+  micro-method-router@0.1.0: {}
